@@ -112,3 +112,14 @@
     btn.setAttribute('aria-label',showB?'Tampilkan tahapan 1–4':'Tampilkan tahapan 5–8');
   });
 })();
+
+(function(){
+  var a=document.getElementById('gal-a'),b=document.getElementById('gal-b'),btn=document.getElementById('swap-gal');
+  if(!a||!b||!btn)return;
+  btn.addEventListener('click',function(){
+    var showB=b.hidden;
+    a.hidden=showB;
+    b.hidden=!showB;
+    btn.setAttribute('aria-label',showB?'Tampilkan foto 1–5':'Tampilkan foto 6–10');
+  });
+})();
